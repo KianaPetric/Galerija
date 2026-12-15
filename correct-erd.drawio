@@ -1,0 +1,289 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36">
+  <diagram id="er-1" name="ER Diagram">
+    <mxGraphModel dx="3632" dy="889" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_umetnina" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="umetnina" vertex="1">
+          <mxGeometry height="45" width="140" x="521" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="e_umetnik" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="umetnik" vertex="1">
+          <mxGeometry height="45" width="140" x="751" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tehnika" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="tehnika" vertex="1">
+          <mxGeometry height="45" width="140" x="831" y="631" as="geometry" />
+        </mxCell>
+        <mxCell id="e_zbirka" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="zbirka" vertex="1">
+          <mxGeometry height="45" width="140" x="501" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="e_razstava" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="razstava" vertex="1">
+          <mxGeometry height="45" width="140" x="181" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="e_kustva" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="kustos" vertex="1">
+          <mxGeometry height="45" width="140" x="201" y="776" as="geometry" />
+        </mxCell>
+        <mxCell id="e_podatki_rest" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="podatki o restavraciji" vertex="1">
+          <mxGeometry height="45" width="170" x="227.5" y="631" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ustvari" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ustvari" vertex="1">
+          <mxGeometry height="55" width="100" x="681" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="r_narijena" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="je narejena z" vertex="1">
+          <mxGeometry height="60" width="120" x="696" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="r_shranjena" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="je shranjena v" vertex="1">
+          <mxGeometry height="60" width="120" x="531" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="r_prikazana" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="je prikazana na" vertex="1">
+          <mxGeometry height="55" width="130" x="361" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ima" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ima" vertex="1">
+          <mxGeometry height="55" width="100" x="381" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="r_organizira" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="organizira" vertex="1">
+          <mxGeometry height="55" width="100" x="-6" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="r_vodi" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="vodi" vertex="1">
+          <mxGeometry height="55" width="100" x="371" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="r_naredila" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="naredila" vertex="1">
+          <mxGeometry height="55" width="100" x="301" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnina_sifra" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="sifra (ID)" vertex="1">
+          <mxGeometry height="40" width="95" x="571" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnina_naslov" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="naslov" vertex="1">
+          <mxGeometry height="40" width="90" x="691" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnina_zacetek" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="leto zacetka" vertex="1">
+          <mxGeometry height="40" width="105" x="711" y="501" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnina_konec" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="leto konca" vertex="1">
+          <mxGeometry height="40" width="100" x="601" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnina_kraj" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="kraj" vertex="1">
+          <mxGeometry height="40" width="90" x="491" y="416" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnina_opis" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="opis" vertex="1">
+          <mxGeometry height="40" width="90" x="491" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnik_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="id umetnika" vertex="1">
+          <mxGeometry height="40" width="110" x="931" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnik_ime" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="ime" vertex="1">
+          <mxGeometry height="40" width="90" x="721" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnik_priimek" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="priimek" vertex="1">
+          <mxGeometry height="40" width="95" x="900" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnik_rojstvo" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="leto rojstva" vertex="1">
+          <mxGeometry height="40" width="100" x="630" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnik_smrt" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="leto smrti" vertex="1">
+          <mxGeometry height="40" width="95" x="827" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="a_umetnik_drzavljanstvo" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="drzavljanstvo" vertex="1">
+          <mxGeometry height="40" width="115" x="843.5" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tehnika_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="id tehnike" vertex="1">
+          <mxGeometry height="40" width="105" x="981" y="676" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tehnika_kategorija" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="kategorija" vertex="1">
+          <mxGeometry height="40" width="120" x="827" y="719" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tehnika_marin" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="marin" vertex="1">
+          <mxGeometry height="40" width="90" x="941" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="a_zbirka_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="id zbirke" vertex="1">
+          <mxGeometry height="40" width="105" x="598.5" y="926" as="geometry" />
+        </mxCell>
+        <mxCell id="a_zbirka_ime" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="ime" vertex="1">
+          <mxGeometry height="40" width="90" x="666" y="871" as="geometry" />
+        </mxCell>
+        <mxCell id="a_zbirka_obdobje" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="obdobje" vertex="1">
+          <mxGeometry height="40" width="95" x="461" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="a_zbirka_opis" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="opis" vertex="1">
+          <mxGeometry height="40" width="90" x="481" y="926" as="geometry" />
+        </mxCell>
+        <mxCell id="a_razstava_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="id razstave" vertex="1">
+          <mxGeometry height="40" width="110" x="51" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="a_razstava_naslov" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="naslov" vertex="1">
+          <mxGeometry height="40" width="90" x="41" y="416" as="geometry" />
+        </mxCell>
+        <mxCell id="a_razstava_zacetek" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="datum zacetka" vertex="1">
+          <mxGeometry height="40" width="115" x="255" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="a_razstava_konec" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="datum konca" vertex="1">
+          <mxGeometry height="40" width="110" x="330" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="a_razstava_lokacija" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="lokacija dvorana" vertex="1">
+          <mxGeometry height="45" width="115" x="131" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="a_kustva_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="id_kustos" vertex="1">
+          <mxGeometry height="40" width="105" x="111" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="a_kustva_name" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="kustva" vertex="1">
+          <mxGeometry height="40" width="90" x="181" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="a_kustva_eposta" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="e-posta" vertex="1">
+          <mxGeometry height="40" width="95" x="281" y="881" as="geometry" />
+        </mxCell>
+        <mxCell id="a_rest_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="id posega" vertex="1">
+          <mxGeometry height="40" width="100" x="176" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="a_rest_opis" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="opis posega" vertex="1">
+          <mxGeometry height="40" width="105" x="176" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="a_rest_datum" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="datum" vertex="1">
+          <mxGeometry height="40" width="90" x="111" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="a_rest_restavrator" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="restavrator" vertex="1">
+          <mxGeometry height="40" width="105" x="301" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="c_1" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_ustvari">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_2" edge="1" parent="1" source="r_ustvari" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_umetnik">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_3" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_narijena">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_4" edge="1" parent="1" source="r_narijena" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_tehnika">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_5" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_shranjena">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_6" edge="1" parent="1" source="r_shranjena" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_zbirka">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_7" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_prikazana">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_8" edge="1" parent="1" source="r_prikazana" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_razstava">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_9" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_ima">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_10" edge="1" parent="1" source="r_ima" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_podatki_rest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_11" edge="1" parent="1" source="e_razstava" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_organizira">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_12" edge="1" parent="1" source="r_organizira" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_kustva">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_13" edge="1" parent="1" source="e_kustva" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_vodi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_14" edge="1" parent="1" source="r_vodi" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_zbirka">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_15" edge="1" parent="1" source="e_kustva" style="endArrow=none;html=1;noEdgeStyle=1;" target="r_naredila">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_16" edge="1" parent="1" source="r_naredila" style="endArrow=none;html=1;noEdgeStyle=1;" target="e_podatki_rest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a1" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnina_sifra">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a2" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnina_naslov">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a3" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnina_zacetek">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a4" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnina_konec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a5" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnina_kraj">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a6" edge="1" parent="1" source="e_umetnina" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnina_opis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a7" edge="1" parent="1" source="e_umetnik" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnik_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a8" edge="1" parent="1" source="e_umetnik" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnik_ime">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a9" edge="1" parent="1" source="e_umetnik" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnik_priimek">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a10" edge="1" parent="1" source="e_umetnik" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnik_rojstvo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a11" edge="1" parent="1" source="e_umetnik" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnik_smrt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a12" edge="1" parent="1" source="e_umetnik" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_umetnik_drzavljanstvo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a13" edge="1" parent="1" source="e_tehnika" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_tehnika_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a14" edge="1" parent="1" source="e_tehnika" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_tehnika_kategorija">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a15" edge="1" parent="1" source="e_tehnika" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_tehnika_marin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a16" edge="1" parent="1" source="e_zbirka" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_zbirka_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a17" edge="1" parent="1" source="e_zbirka" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_zbirka_ime">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a18" edge="1" parent="1" source="e_zbirka" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_zbirka_obdobje">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a19" edge="1" parent="1" source="e_zbirka" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_zbirka_opis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a20" edge="1" parent="1" source="e_razstava" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_razstava_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a21" edge="1" parent="1" source="e_razstava" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_razstava_naslov">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a22" edge="1" parent="1" source="e_razstava" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_razstava_zacetek">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a23" edge="1" parent="1" source="e_razstava" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_razstava_konec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a24" edge="1" parent="1" source="e_razstava" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_razstava_lokacija">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a25" edge="1" parent="1" source="e_kustva" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_kustva_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a26" edge="1" parent="1" source="e_kustva" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_kustva_name">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a27" edge="1" parent="1" source="e_kustva" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_kustva_eposta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a28" edge="1" parent="1" source="e_podatki_rest" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_rest_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a29" edge="1" parent="1" source="e_podatki_rest" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_rest_opis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a30" edge="1" parent="1" source="e_podatki_rest" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_rest_datum">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_a31" edge="1" parent="1" source="e_podatki_rest" style="endArrow=none;html=1;noEdgeStyle=1;" target="a_rest_restavrator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
