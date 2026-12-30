@@ -113,3 +113,14 @@ df.drop(columns=["leto_zacetka_num", "drzava_dela"]).to_csv(
     "podatki/umetnina_s_fk.csv", index=False, encoding="utf-8-sig"
 )
 print(f"Generiranih umetnikov: {len(umetnik_df)}")
+
+import pandas as pd
+
+umetnik = pd.read_csv("podatki/umetnik.csv", encoding="utf-8-sig")
+umetnina = pd.read_csv("podatki/umetnina_s_fk.csv", encoding="utf-8-sig")
+
+print("Umetniki:", len(umetnik))
+print("Manjkajoči id_umetnika v umetnina_s_fk:", umetnina["id_umetnika"].isna().sum())
+print("Razpon letnic rojstva:", umetnik["leto_rojstva"].min(), "–", umetnik["leto_rojstva"].max())
+print("Top državljanstva:\n", umetnik["drzavljanstvo"].value_counts().head(10))
+print("Podvojeni ID-ji umetnikov:", umetnik["id_umetnika"].duplicated().sum())

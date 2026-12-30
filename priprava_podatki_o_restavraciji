@@ -1,0 +1,70 @@
+from pathlib import Path
+from datetime import date, timedelta
+import random
+import pandas as pd
+
+random.seed(42)
+
+baza_mape = Path(__file__).resolve().parent
+umetnina_csv = baza_mape / "podatki" / "umetnina_s_fk.csv"
+kustos_csv = baza_mape / "podatki" / "kustos.csv"
+
+df_umetnina = pd.read_csv(umetnina_csv, encoding="utf-8-sig")
+
+# Poišči primarni ključ umetnine (sifra / id_umetnine / id)
+id_col = next(
+    (c for c in ["sifra", "id_umetnine", "id", "ID"] if c in df_umetnina.columns),
+    df_umetnina.columns[0],
+)
+vsi_id_umetnin = df_umetnina[id_col].dropna().tolist()
+
+# Če kustos.csv že obstaja, uporabi realne ID-je, sicer začasni razpon 1..10
+if kustos_csv.exists():
+    df_kustos = pd.read_csv(kustos_csv, encoding="utf-8-sig")
+    k_col = "id_kustos" if "id_kustos" in df_kustos.columns else df_kustos.columns[0]
+    vsi_id_kustosov = df_kustos[k_col].dropna().tolist()
+else:
+    vsi_id_kustosov = list(range(1, 11))
+
+restavratorji = [
+    "Ana Novak", "Marko Horvat", "Maja Kovač", "Luka Krajnc",
+    "Nina Zupančič", "Tomaž Potočnik", "Sara Vidmar", "Jan Mlakar",
+    "Eva Kos", "Matej Vidic",
+]
+
+opisi_posegov = [
+    "Površinsko čiščenje in odstranjevanje starega laka",
+    "Utrjevanje barvne plasti in retuša manjših poškodb",
+    "Konzerviranje okvirja in zaščitni premaz",
+    "Odstranjevanje prahu in stabilizacija podlage",
+    "Sanacija razpok na platnu in napenjanje na podokvir",
+    "Čiščenje kovinske površine in zaščita pred korozijo",
+    "Konsolidacija papirne podlage in ravnanje robov",
+    "Preventivni pregled stanja in mikroklimatska zaščita",
+]
+
+# Izberemo naključnih ~300 umetnin, ki so bile restavrirane
+izbrane_umetnine = random.sample(vsi_id_umetnin, k=min(300, len(vsi_id_umetnin)))
+zacetek = date(2015, 1, 1)
+konec = date(2026, 12, 1)
+dni_razpon = (konec - zacetek).days
+
+vrstice = []
+for idx, id_um in enumerate(izbrane_umetnine, start=1):
+    datum_posega = zacetek + timedelta(days=random.randint(0, dni_razpon))
+    vrstice.append({
+        "id_posega": idx,
+        "restavrator": random.choice(restavratorji),
+        "datum": datum_posega.isoformat(),
+        "opis_posega": random.choice(opisi_posegov),
+        "id_umetnine": id_um,
+        "id_kustos": random.choice(vsi_id_kustosov),
+    })
+
+restavracija_df = pd.DataFrame(vrstice)
+izhodni_csv = baza_mape / "podatki" / "podatki_o_restavraciji.csv"
+restavracija_df.to_csv(izhodni_csv, index=False, encoding="utf-8-sig")
+
+print(f"Uporabljen ID umetnine: {id_col}")
+print(f"Generiranih posegov: {len(restavracija_df)}")
+print(f"Shranjeno v: {izhodni_csv}")
